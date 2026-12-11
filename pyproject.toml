@@ -19,11 +19,11 @@ requests = "*"
 cysystemd = "*"
 djangorestframework = "*"
 django-filter = "*"
-google-auth = "^2.59.0"
-google-api-python-client = "^2.200.0"
+google-auth = "^2.63.3"
+google-api-python-client = "^2.204.0"
 pyjwt = "^2.15.0"
 icalendar = "^7.3.0"
-django-otp = {extras = ["qrcode"], version = "^1.7.3"}
+django-otp = {extras = ["qrcode"], version = "^1.8.0"}
 
 [tool.poetry.group.dev.dependencies]
 black = "*"
