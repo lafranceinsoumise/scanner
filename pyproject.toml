@@ -11,7 +11,7 @@ django = "^6.1"
 django-cors-headers = "^4.9.0"
 pillow = "^12.3.0"
 pytz = "*"
-qrcode = "^8.2"
+qrcode = "^8.3"
 tqdm = "*"
 prometheus-client = "*"
 html2text = "*"
@@ -19,11 +19,11 @@ requests = "*"
 cysystemd = "*"
 djangorestframework = "*"
 django-filter = "*"
-google-auth = "^2.59.0"
-google-api-python-client = "^2.200.0"
+google-auth = "^2.63.7"
+google-api-python-client = "^2.204.1"
 pyjwt = "^2.15.0"
 icalendar = "^7.3.0"
-django-otp = {extras = ["qrcode"], version = "^1.7.3"}
+django-otp = {extras = ["qrcode"], version = "^1.8.1"}
 
 [tool.poetry.group.dev.dependencies]
 black = "*"
